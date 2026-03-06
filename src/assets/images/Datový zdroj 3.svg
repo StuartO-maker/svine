@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Vrstva_2" data-name="Vrstva 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 377.41 1022.38">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        font-family: 'Instrument Serif', serif;
+        font-size: 139.48px;
+      }
+
+      .cls-4 {
+        letter-spacing: -.02em;
+      }
+    </style>
+  </defs>
+  <g id="about1">
+    <g>
+      <g>
+        <rect class="cls-2" y="833.22" width="377.41" height="173.04"/>
+        <text class="cls-3" transform="translate(44.55 994.28)"><tspan class="cls-1" x="0" y="0">S</tspan><tspan class="cls-4" x="55.93" y="0">V</tspan><tspan x="117.44" y="0">INĚ</tspan></text>
+      </g>
+      <g>
+        <g>
+          <rect class="cls-2" width="377.41" height="173.04"/>
+          <text class="cls-3" transform="translate(44.55 161.06)"><tspan class="cls-1" x="0" y="0">S</tspan><tspan class="cls-4" x="55.93" y="0">V</tspan><tspan x="117.44" y="0">INĚ</tspan></text>
+        </g>
+        <g>
+          <rect class="cls-2" y="206.51" width="377.41" height="173.04"/>
+          <text class="cls-3" transform="translate(44.55 367.57)"><tspan class="cls-1" x="0" y="0">S</tspan><tspan class="cls-4" x="55.93" y="0">V</tspan><tspan x="117.44" y="0">INĚ</tspan></text>
+        </g>
+        <g>
+          <rect class="cls-2" y="413.01" width="377.41" height="173.04"/>
+          <text class="cls-3" transform="translate(44.55 574.07)"><tspan class="cls-1" x="0" y="0">S</tspan><tspan class="cls-4" x="55.93" y="0">V</tspan><tspan x="117.44" y="0">INĚ</tspan></text>
+        </g>
+        <g>
+          <rect class="cls-2" y="626.64" width="377.41" height="173.04"/>
+          <text class="cls-3" transform="translate(44.55 787.7)"><tspan class="cls-1" x="0" y="0">S</tspan><tspan class="cls-4" x="55.93" y="0">V</tspan><tspan x="117.44" y="0">INĚ</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

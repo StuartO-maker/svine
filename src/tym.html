@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Svine - Tym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        html:has(body.tym-page) {
+            background: none;
+        }
+
+        body.tym-page {
+            background: none;
+            min-height: 100vh;
+        }
+
+        body.tym-page::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            background: linear-gradient(160deg, #1a2840 0%, #0f1e35 40%, #121e2e 70%, #0c1a30 100%);
+            pointer-events: none;
+        }
+
+        body.tym-page::after {
+            content: '';
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="4" stitchTiles="stitch" result="noise" /></filter><rect width="200" height="200" fill="%23fff" filter="url(%23noise)" opacity="0.18"/></svg>');
+            background-size: 200px 200px;
+            background-repeat: repeat;
+            pointer-events: none;
+        }
+
+        .tym-main {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            min-height: 160vh;
+        }
+
+        .tym-image {
+            width: clamp(300px, 70vw, 900px);
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body class="tym-page">
+    <header>
+        <nav class="dropdown-menu" aria-label="Hlavni navigace">
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu">
+                menu
+            </button>
+            <ul class="menu-list" id="main-menu">
+                <li><a href="index.html">Úvod</a></li>
+                <li><a class="is-active" href="tym.html">Tým</a></li>
+                <li><a href="sponzori.html">Sponzoři</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="tym-main">
+        <img src="assets/images/tym.png" alt="Tym" class="tym-image">
+    </main>
+
+    <footer class="footer-bar" aria-label="Spodni panel">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h2 class="footer-title">Sociální sítě</h2>
+                <ul class="footer-list">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">TikTok</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h2 class="footer-title">Sponzoři</h2>
+                <ul class="footer-list">
+                    <li><span class="placeholder">Sponzor 1</span></li>
+                    <li><span class="placeholder">Sponzor 2</span></li>
+                    <li><span class="placeholder">Sponzor 3</span></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

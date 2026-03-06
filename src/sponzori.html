@@ -1,0 +1,155 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Svinje - Sponzori</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        html:has(body.sponzori-page) {
+            background: none;
+        }
+
+        body.sponzori-page {
+            background: none;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        body.sponzori-page::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            background:
+                radial-gradient(ellipse 120% 60% at 50% 110%, #0c213c 0%, #0e1826 40%, transparent 70%),
+                radial-gradient(ellipse 80% 130% at 50% 50%, #0e1826 0%, #121e2e 30%, transparent 65%),
+                radial-gradient(ellipse 60% 90% at 0% 20%, rgba(80,80,130,0.2) 0%, rgba(69,71,91,0.3) 20%, transparent 55%),
+                radial-gradient(ellipse 50% 60% at 2% 85%, rgba(223,198,151,0.25) 0%, transparent 55%),
+                radial-gradient(ellipse 55% 80% at 100% 30%, rgba(246,204,141,0.2) 0%, transparent 55%),
+                radial-gradient(ellipse 50% 55% at 98% 80%, rgba(248,215,159,0.2) 0%, transparent 50%),
+                linear-gradient(160deg, #1a2840 0%, #0f1e35 40%, #121e2e 70%, #0c1a30 100%);
+            pointer-events: none;
+        }
+
+        body.sponzori-page::after {
+            content: '';
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="4" stitchTiles="stitch" result="noise" /></filter><rect width="200" height="200" fill="%23fff" filter="url(%23noise)" opacity="0.18"/></svg>');
+            background-size: 200px 200px;
+            background-repeat: repeat;
+            pointer-events: none;
+        }
+
+        .sponzori-main {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 40px;
+            height: 100vh;
+        }
+
+        .sponsors-section {
+            position: fixed;
+            bottom: 30px;
+            left: 0;
+            right: 0;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            padding: 0 40px;
+            pointer-events: none;
+        }
+
+        .sponsors-logos {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .sponsors-logos img {
+            height: 120px;
+            width: auto;
+            display: block;
+            filter: brightness(0) invert(1);
+            opacity: 0.85;
+        }
+
+        .sponsors-thank {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.1em;
+            letter-spacing: 3px;
+            color: rgba(255,255,255,0.6);
+            text-transform: lowercase;
+            text-align: center;
+        }
+
+        .svine-title {
+            width: clamp(300px, 50vw, 700px);
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body class="sponzori-page">
+    <header>
+        <nav class="dropdown-menu" aria-label="Hlavni navigace">
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu">
+                menu
+            </button>
+            <ul class="menu-list" id="main-menu">
+                <li><a href="index.html">Úvod</a></li>
+                <li><a href="tym.html">Tým</a></li>
+                <li><a class="is-active" href="sponzori.html">Sponzoři</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="sponzori-main">
+        <img src="assets/images/svine_big.svg" alt="Svine" class="svine-title">
+    </main>
+
+    <div class="sponsors-section">
+        <div class="sponsors-logos">
+            <img src="assets/images/sponzor1_1.svg" alt="Sponzor 1">
+            <img src="assets/images/sponzor2.svg" alt="Sponzor 2">
+        </div>
+        <p class="sponsors-thank">Děkujeme vám!</p>
+    </div>
+
+    <footer class="footer-bar" aria-label="Spodni panel">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h2 class="footer-title">Sociální sítě</h2>
+                <ul class="footer-list">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">TikTok</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h2 class="footer-title">Sponzoři</h2>
+                <ul class="footer-list">
+                    <li><span class="placeholder">Sponzor 1</span></li>
+                    <li><span class="placeholder">Sponzor 2</span></li>
+                    <li><span class="placeholder">Sponzor 3</span></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
